@@ -9,3 +9,7 @@ Answer: A field that data science can be applied to is healthcare. For example, 
 Q3: What is the difference between Merging and Rebasing?
 
 Answer: Merging combines two branches by creating a new commit that ties together the histories of both branches, preserving the original branch history. Rebasing moves or replays the commits from one branch onto another, resulting in a cleaner, linear history without an extra merge commit.
+
+Q4: What are you looking forward to this semester?
+
+Answer: I am looking forward to using python to collect, process, and analyze large datasets and gain experience with real world data.
